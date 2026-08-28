@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Khalep Velarde</string>
+    <string name="title">Software Developer &amp; Startup Founder</string>
+    <string name="phone_number">+51 987 654 321</string>
+    <string name="social_handle">@khalep2005</string>
+    <string name="email">khalep.velarde@unmsm.edu.pe</string>
+</resources>
